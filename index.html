@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>문혜주_포토폴리오</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
     <script src="js/script.js" defer></script>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/login.css">
@@ -117,7 +119,7 @@
                 <p class="description">수업과 프로젝트에서 사용하며 하나씩 익혀 가고 있습니다.</p>
             </div>
             <div class="skill-box">
-                <div class="skill">
+                <div class="skill" data-aos="flip-right" data-aos-duration="1000">
                     <img class="day-icon" src="images/icon-day.png" alt="">
                     <img class="night-icon" src="images/icon-night.png" alt="">
                     <h3>Web</h3>
@@ -125,7 +127,7 @@
                     <p class="tools"><b>HTML · CSS · JavaScript</b></p>
                     <p class="tools-desc">HTML로 구조를 만들고 CSS로 배치합니다. JavaScript로 간단한 버튼 동작을 구현합니다.</p>
                 </div>
-                <div class="skill">
+                <div class="skill" data-aos="flip-right" data-aos-duration="2000">
                     <img class="day-icon" src="images/icon-day.png" alt="">
                     <img class="night-icon" src="images/icon-night.png" alt="">
                     <h3>Language</h3>
@@ -133,7 +135,7 @@
                     <p class="tools"><b>Java · Python · C</b></p>
                     <p class="tools-desc">프로그래밍 기본 문법을 학습하고, Java 게임을 만들며 객체와 메서드를 연습했습니다.</p>
                 </div>
-                <div class="skill">
+                <div class="skill" data-aos="flip-right" data-aos-duration="3000">
                     <img class="day-icon" src="images/icon-day.png" alt="">
                     <img class="night-icon" src="images/icon-night.png" alt="">
                     <h3>Database & Tools</h3>
@@ -153,7 +155,7 @@
                 <p class="description">배운 내용을 적용하며 완성해 가는 프로젝트입니다.</p>
             </div>
             <div class="cards">
-                <div class="card" data-aos="fade-up">
+                <div class="card">
                     <div class="cover1">
                         <div class="race">
                             <hr>
@@ -176,7 +178,7 @@
                         <p>객체지향프로그래밍 수업에서 만든 Java 게임입니다. 동물 캐릭터가 경주하는 구조를 만들며 클래스, 객체 생성, 메서드 활용을 연습했습니다.</p>
                     </div>
                 </div>
-                <div class="card" data-aos="fade-up">
+                <div class="card">
                     <div class="cover2">
                         <div class="poker">
                             <hr>
@@ -198,7 +200,7 @@
                         <p>HTML과 CSS로 카드 게임 화면을 구성하고 있습니다. JavaScript로 카드 분배, 버튼 이벤트, 승패 판정과 점수 계산 로직을 구현하는 프로젝트입니다.</p>
                     </div>
                 </div>
-                <div class="card" data-aos="fade-up">
+                <div class="card">
                     <div class="cover3">
                         <div class="review">
                             <hr>
@@ -235,7 +237,7 @@
             <a class="email" href="mailto:hyeju2038@gmail.com">hyeju2038@gmail.com</a>
         </div>
     </div>
-    <audio id="bgm" src="audio/shinchan.mp3" preload="none"></audio>
+    <audio id="bgm" src="audio/shinchan.mp3" preload="none" loop></audio>
     <button class="music-button" id="music-button" type="button" aria-label="음악 재생">
         <img src="images/music.png" alt="노래가 재생되지 않음">
     </button>

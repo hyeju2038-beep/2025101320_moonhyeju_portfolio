@@ -439,14 +439,14 @@ body.dark .skill h3 {
 
 .cards {
     display: flex;
-    gap: 20px;
 }
 
 .card {
     box-sizing: border-box;
     flex: 1;
-    min-width: 0;
-    margin: 0;
+    width: 90%;
+    max-width: 350px;
+    margin: 0 10px;
     padding: 0;
     border: 1px solid black;
     border-radius: 20px;
@@ -454,21 +454,21 @@ body.dark .skill h3 {
 }
 
 .card .cover1 {
-    box-sizing: padding;
+    box-sizing: border-box;
     background-color: #fff1ac;
     padding: 20px;
     border-radius: 20px 20px 0 0;
 }
 
 .card .cover2 {
-    box-sizing: padding;
+    box-sizing: border-box;
     background-color: #fff1ac;
     padding: 20px;
     border-radius: 20px 20px 0 0;
 }
 
 .card .cover3 {
-    box-sizing: padding;
+    box-sizing: border-box;
     background-color: #fff1ac;
     padding: 20px;
     border-radius: 20px 20px 0 0;
@@ -784,7 +784,7 @@ button {
     .card {
         width: 100%;
         box-sizing: border-box;
-        margin: 0;
+        margin: 0 auto;
     }
 
     .contact-box {

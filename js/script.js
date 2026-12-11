@@ -61,3 +61,5 @@ window.addEventListener("scroll", function () {
     const percent = (scrolled / total) * 100;
     document.querySelector(".progress-bar").style.width = percent + "%";
 });
+
+AOS.init();
