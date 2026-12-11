@@ -53,3 +53,11 @@ musicButton.addEventListener('click', () => {
 bgm.addEventListener('ended', () => {
     musicButton.classList.remove('playing');
 });
+
+
+window.addEventListener("scroll", function () {
+    const scrolled = window.scrollY;   // 지금까지 내려온 거리
+    const total = document.documentElement.scrollHeight - window.innerHeight;   // 내려갈 수 있는 전체 거리
+    const percent = (scrolled / total) * 100;
+    document.querySelector(".progress-bar").style.width = percent + "%";
+});
