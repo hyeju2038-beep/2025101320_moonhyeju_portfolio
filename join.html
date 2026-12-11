@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입 | HYEJU</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+    <script src="js/login.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body class="login-page">
+    <nav class="navbar">
+        <a class="logo" href="index.html">HYEJU</a>
+    </nav>
+    <main class="login-layout">
+        <section class="login-box">
+            <p class="label">MOON HYEJU / PORTFOLIO</p>
+            <h1>만나서 반가워요!</h1>
+            <p class="login-text">아래 정보를 입력해 주세요.</p>
+            <form id="join-form">
+                <label for="join-id">아이디</label>
+                <input id="join-id" type="text" autocomplete="username" required>
+                <label for="join-password">비밀번호</label>
+                <input id="join-password" type="password" autocomplete="new-password" required>
+                <label for="confirm-password">비밀번호 확인</label>
+                <input id="confirm-password" type="password" autocomplete="new-password" required>
+                <label for="join-name">이름</label>
+                <input id="join-name" type="text" autocomplete="name" required>
+                <label for="join-birthday">생년월일</label>
+                <input id="join-birthday" type="date" autocomplete="bday" required>
+                <label for="join-email">이메일</label>
+                <div class="email-box">
+                    <input id="join-email" type="text" pattern="[^\s@]+" aria-label="이메일 아이디" required>
+                    <span>@</span>
+                    <select aria-label="이메일 도메인">
+                        <option>naver.com</option>
+                        <option>gmail.com</option>
+                        <option>daum.net</option>
+                        <option>nate.com</option>
+                    </select>
+                </div>
+                <button class="login-button" type="submit">가입하기</button>
+            </form>
+            <p class="login-guide">이미 계정이 있나요? <a href="login.html">로그인</a></p>
+            <a class="back-link" href="index.html">포트폴리오로 돌아가기</a>
+        </section>
+    </main>
+</body>
+</html>

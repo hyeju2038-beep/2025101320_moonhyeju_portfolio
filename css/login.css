@@ -1,0 +1,212 @@
+.login-layout {
+    padding: 40px 20px;
+}
+
+.login-box {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 460px;
+    margin: 0 auto;
+    padding: 32px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+.login-box h1 {
+    font-size: 32px;
+    margin: 18px 0;
+}
+
+.login-text {
+    color: #596271;
+    line-height: 1.7;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.login-box label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"],
+.login-box input[type="date"],
+.login-box select {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    margin-bottom: 8px;
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    background-color: #fffdf3;
+    color: #222222;
+    font: inherit;
+}
+
+.login-box input:focus-visible,
+.login-box select:focus-visible {
+    outline: 2px solid #c53540;
+    outline-offset: 2px;
+}
+
+.login-box .remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0 12px;
+}
+
+.login-box input[type="checkbox"] {
+    accent-color: #c53540;
+}
+
+.login-button {
+    padding: 13px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #df3e42;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background-color: #b82d39;
+}
+
+.login-guide {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.login-guide a {
+    color: #b82d39;
+    font-weight: 700;
+}
+
+.back-link {
+    display: block;
+    margin-top: 22px;
+    color: #596271;
+    text-align: center;
+    font-size: 13px;
+}
+
+.email-box {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.email-box input {
+    flex: 1;
+}
+
+.email-box select {
+    flex: 1;
+}
+
+body.dark .login-box {
+    background-color: rgba(30, 30, 30, 0.97);
+    border-color: #777777;
+    color: white;
+}
+
+body.dark .login-text,
+body.dark .back-link {
+    color: #cccccc;
+}
+
+body.dark .login-guide a {
+    color: #ff9398;
+}
+
+body.dark .login-box input[type="text"],
+body.dark .login-box input[type="password"],
+body.dark .login-box input[type="date"],
+body.dark .login-box select {
+    background-color: #333333;
+    border-color: #666666;
+    color: white;
+}
+
+.menu {
+    align-items: center;
+    flex-grow: 1;
+}
+
+.menu .right {
+    margin-left: auto;
+}
+
+.login {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: #df3e42;
+    padding: 7.5px 12px;
+    border-radius: 5px;
+}
+
+.menu .login a,
+body.dark .menu .login a {
+    color: white;
+}
+
+.login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+    .navbar .buttons {
+        gap: 8px;
+    }
+
+    .navbar .mode {
+        white-space: nowrap;
+    }
+
+    .login-layout {
+        padding: 28px 16px;
+    }
+
+    .login-box {
+        padding: 24px;
+    }
+
+    .login-box h1 {
+        font-size: 28px;
+    }
+
+    .menu li {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .menu .right {
+        margin-left: 0;
+    }
+
+    .menu .login {
+        padding: 7.5px 0;
+    }
+
+    .menu .login {
+        background: none;
+        box-shadow: none;
+    }
+
+    .menu .login a,
+    body.dark .menu .login a {
+        color: #df3e42;
+    }
+}
